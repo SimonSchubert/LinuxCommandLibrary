@@ -70,7 +70,7 @@ Removing a package can remove, or refuse to remove, other packages that depend o
 
 # SEE ALSO
 
-[apt](/man/apt)(8), [apt-get](/man/apt-get)(8), [apt-autoremove](/man/apt-autoremove)(8)
+[apt](/man/apt)(8), [apt-purge](/man/apt-purge)(8), [apt-get](/man/apt-get)(8), [apt-autoremove](/man/apt-autoremove)(8)
 
 # RESOURCES
 

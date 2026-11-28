@@ -62,7 +62,7 @@ If the main process ignores SIGTERM, the container may not stop until the timeou
 
 # SEE ALSO
 
-[docker-stop](/man/docker-stop)(1), [docker-start](/man/docker-start)(1), [docker-container-start](/man/docker-container-start)(1), [docker-rm](/man/docker-rm)(1), [docker-ps](/man/docker-ps)(1)
+[docker-stop](/man/docker-stop)(1), [docker-container-restart](/man/docker-container-restart)(1), [docker-start](/man/docker-start)(1), [docker-container-start](/man/docker-container-start)(1), [docker-rm](/man/docker-rm)(1), [docker-ps](/man/docker-ps)(1)
 
 # RESOURCES
 

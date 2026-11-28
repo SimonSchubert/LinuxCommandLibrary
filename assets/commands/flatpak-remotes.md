@@ -73,7 +73,7 @@ Disabled remotes stay on disk but are hidden unless **--show-disabled** is set. 
 
 # SEE ALSO
 
-[flatpak](/man/flatpak)(1), [flatpak-remote-info](/man/flatpak-remote-info)(1), [flatpak-install](/man/flatpak-install)(1), [flatpak-list](/man/flatpak-list)(1)
+[flatpak](/man/flatpak)(1), [flatpak-remote-add](/man/flatpak-remote-add)(1), [flatpak-remote-delete](/man/flatpak-remote-delete)(1), [flatpak-remote-ls](/man/flatpak-remote-ls)(1), [flatpak-remote-modify](/man/flatpak-remote-modify)(1), [flatpak-remote-info](/man/flatpak-remote-info)(1), [flatpak-install](/man/flatpak-install)(1), [flatpak-list](/man/flatpak-list)(1)
 
 # RESOURCES
 

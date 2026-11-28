@@ -93,4 +93,4 @@ Requires a Wayland compositor (not X11). Needs kernel modules for binder and ash
 
 # SEE ALSO
 
-[anbox](/man/anbox)(1), [lxc](/man/lxc)(1)
+[waydroid-shell](/man/waydroid-shell)(1), [anbox](/man/anbox)(1), [lxc](/man/lxc)(1)

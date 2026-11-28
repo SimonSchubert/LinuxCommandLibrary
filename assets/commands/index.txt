@@ -2,6 +2,7 @@
 2fa.md
 2to3.md
 3d-ascii-viewer.md
+7-days-to-die.md
 7z.md
 7za.md
 7zr.md
@@ -291,6 +292,7 @@ apt-add-repository.md
 apt-autoremove.md
 apt-cache.md
 apt-cdrom.md
+apt-clean.md
 apt-clone.md
 apt-config.md
 apt-extracttemplates.md
@@ -302,9 +304,13 @@ apt-key.md
 apt-list.md
 apt-mark.md
 apt-moo.md
+apt-purge.md
+apt-reinstall.md
 apt-remove.md
 apt-secure.md
+apt-show.md
 apt-sortpkgs.md
+apt-update.md
 apt.md
 aptd.md
 aptdcon.md
@@ -653,6 +659,7 @@ backlit-kbd.md
 bacon.md
 badblocks.md
 bagels.md
+baidupcs-go.md
 baksmali.md
 balena-etcher.md
 balena.md
@@ -853,6 +860,7 @@ brew-autoremove.md
 brew-bundle.md
 brew-cask.md
 brew-cleanup.md
+brew-deps.md
 brew-info.md
 brew-install.md
 brew-leaves.md
@@ -1740,6 +1748,7 @@ desktui.md
 detect-secrets.md
 detex.md
 detox.md
+dev-memo.md
 devcontainer.md
 devenv.md
 devpod.md
@@ -1897,6 +1906,7 @@ docker-container-logs.md
 docker-container-ls.md
 docker-container-remove.md
 docker-container-rename.md
+docker-container-restart.md
 docker-container-rm.md
 docker-container-run.md
 docker-container-start.md
@@ -1927,6 +1937,7 @@ docker-node.md
 docker-ps.md
 docker-pull.md
 docker-rename.md
+docker-restart.md
 docker-rm.md
 docker-rmi.md
 docker-run.md
@@ -2020,9 +2031,12 @@ dotfiles.md
 dotlockfile.md
 dotnet-add-package.md
 dotnet-add-reference.md
+dotnet-add.md
 dotnet-build.md
 dotnet-ef.md
+dotnet-package-add.md
 dotnet-publish.md
+dotnet-reference-add.md
 dotnet-restore.md
 dotnet-run.md
 dotnet-test.md
@@ -2474,7 +2488,11 @@ flatpak-list.md
 flatpak-mask.md
 flatpak-override.md
 flatpak-ps.md
+flatpak-remote-add.md
+flatpak-remote-delete.md
 flatpak-remote-info.md
+flatpak-remote-ls.md
+flatpak-remote-modify.md
 flatpak-remotes.md
 flatpak-run.md
 flatpak-search.md
@@ -3100,6 +3118,8 @@ glab-mr.md
 glab-pipeline.md
 glab-release.md
 glab-repo.md
+glab-schedule.md
+glab-ssh-key.md
 glab-variable.md
 glab.md
 gladtex.md
@@ -3461,6 +3481,7 @@ help.md
 help2man.md
 herdr.md
 heretek.md
+heretic.md
 heroku.md
 hevi.md
 hexabyte.md
@@ -4196,6 +4217,7 @@ kibi.md
 kid3.md
 kill.md
 killall.md
+killing-floor.md
 killport.md
 kimi.md
 kind.md
@@ -4228,6 +4250,7 @@ knock.md
 knockd.md
 knotc.md
 ko.md
+kobo.md
 koboldcpp.md
 kodi-send.md
 koji-build.md
@@ -4382,6 +4405,7 @@ lazyagent.md
 lazycelery.md
 lazycut.md
 lazydocker.md
+lazyfwd.md
 lazygit.md
 lazyjj.md
 lazyjournal.md
@@ -6496,6 +6520,7 @@ podman-import.md
 podman-load.md
 podman-login.md
 podman-machine.md
+podman-network.md
 podman-ps.md
 podman-pull.md
 podman-rm.md
@@ -8165,6 +8190,7 @@ systemd-run.md
 systemd-socket-activate.md
 systemd-stdio-bridge.md
 systemd-sysext.md
+systemd-sysinstall.md
 systemd-sysusers.md
 systemd-tmpfiles.md
 systemd-tty-ask-password-agent.md
@@ -8301,6 +8327,7 @@ textql.md
 textsnap.md
 textual-astview.md
 textual-paint.md
+tfenv.md
 tfjournal.md
 tfmtodit.md
 tfsec.md
@@ -9016,6 +9043,7 @@ watchman.md
 watson.md
 waybackurls.md
 waybar.md
+waydroid-shell.md
 waydroid.md
 wayland-info.md
 waymark-executor.md

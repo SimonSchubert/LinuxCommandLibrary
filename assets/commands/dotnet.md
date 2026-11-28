@@ -110,4 +110,4 @@ The dotnet CLI was introduced with **.NET Core** in **2016** as Microsoft's cros
 
 # SEE ALSO
 
-[msbuild](/man/msbuild)(1)
+[dotnet-add](/man/dotnet-add)(1), [dotnet-package-add](/man/dotnet-package-add)(1), [dotnet-reference-add](/man/dotnet-reference-add)(1), [msbuild](/man/msbuild)(1)
