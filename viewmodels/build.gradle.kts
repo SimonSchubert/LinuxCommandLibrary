@@ -11,10 +11,15 @@ group = "com.linuxcommandlibrary"
 kotlin {
     android {
         namespace = "com.linuxcommandlibrary.app.viewmodels"
-        compileSdk =
-            libs.versions.android.compileSdk
-                .get()
-                .toInt()
+        // Compose 1.13 AARs require compile SDK 37.1.
+        compileSdk {
+            version =
+                release(
+                    libs.versions.android.compileSdk
+                        .get()
+                        .toInt(),
+                ) { minorApiLevel = 1 }
+        }
         minSdk =
             libs.versions.android.minSdk
                 .get()
