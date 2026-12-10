@@ -15,6 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          # A fork PR's branch lives in the fork, not here.
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
           ref: ${{ github.head_ref || github.ref }}
       - uses: actions/setup-java@v6
         with:
