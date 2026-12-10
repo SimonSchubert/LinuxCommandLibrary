@@ -278,7 +278,7 @@ jobs:
             -w /src \
             archlinux:latest \
             bash -lc 'set -euo pipefail
-              pacman -Sy --noconfirm cmake ninja gcc qt6-base qt6-declarative qt6-svg
+              pacman -Syu --noconfirm cmake ninja gcc qt6-base qt6-declarative qt6-svg
               exec scripts/package-linux-gui.sh "$VERSION" x86_64
             '
       - name: Upload Linux Qt GUI x86_64 Artifact
