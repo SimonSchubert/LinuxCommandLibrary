@@ -14,9 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -41,7 +41,7 @@ jobs:
           keyStorePassword: ${{ secrets.KEYSTORE_PASSWORD }}
           keyPassword: ${{ secrets.KEYSTORE_PASSWORD }}
       - name: Upload APK Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: signed-apk
           path: android/build/outputs/apk/release/android-release-signed.apk
@@ -51,9 +51,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -74,12 +74,12 @@ jobs:
           chmod +x cli-linux-arm64/lcl
           cd cli-linux-arm64 && zip -r ../cli-linux-arm64.zip lcl
       - name: Upload Linux x64 CLI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cli-linux-x64
           path: cli-linux-x64.zip
       - name: Upload Linux arm64 CLI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cli-linux-arm64
           path: cli-linux-arm64.zip
@@ -89,9 +89,9 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -112,12 +112,12 @@ jobs:
           chmod +x cli-macos-arm64/lcl
           cd cli-macos-arm64 && zip -r ../cli-macos-arm64.zip lcl
       - name: Upload macOS x64 CLI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cli-macos-x64
           path: cli-macos-x64.zip
       - name: Upload macOS arm64 CLI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cli-macos-arm64
           path: cli-macos-arm64.zip
@@ -127,9 +127,9 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -142,7 +142,7 @@ jobs:
           Compress-Archive -Path cli-windows-x64\lcl.exe -DestinationPath cli-windows-x64.zip
         shell: pwsh
       - name: Upload Windows CLI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cli-windows-x64
           path: cli-windows-x64.zip
@@ -152,9 +152,9 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -163,7 +163,7 @@ jobs:
       - name: Build DMG
         run: bash ./gradlew :desktopApp:packageReleaseDmg --stacktrace
       - name: Upload DMG Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dmg-package
           path: desktopApp/build/compose/binaries/main-release/dmg/*.dmg
@@ -173,16 +173,16 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
       - name: Build MSI
         run: ./gradlew :desktopApp:packageReleaseMsi --stacktrace
       - name: Upload MSI Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: msi-package
           path: desktopApp/build/compose/binaries/main-release/msi/*.msi
@@ -192,9 +192,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -203,7 +203,7 @@ jobs:
       - name: Build DEB
         run: ./gradlew :desktopApp:packageReleaseDeb --stacktrace
       - name: Upload DEB Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: deb-package
           path: desktopApp/build/compose/binaries/main-release/deb/*.deb
@@ -213,9 +213,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -226,7 +226,7 @@ jobs:
       - name: Build RPM
         run: ./gradlew :desktopApp:packageReleaseRpm --stacktrace
       - name: Upload RPM Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rpm-package
           path: desktopApp/build/compose/binaries/main-release/rpm/*.rpm
@@ -236,9 +236,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -253,7 +253,7 @@ jobs:
           cd desktopApp/build/compose/binaries/main-release/app
           tar czf "$GITHUB_WORKSPACE/LinuxCommandLibrary-linux-x86_64.tar.gz" LinuxCommandLibrary
       - name: Upload Tarball Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-tar-package
           path: LinuxCommandLibrary-linux-x86_64.tar.gz
@@ -266,7 +266,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set execution flag for packager
         run: chmod +x scripts/package-linux-gui.sh
       - name: Build Qt GUI against Arch Qt
@@ -282,7 +282,7 @@ jobs:
               exec scripts/package-linux-gui.sh "$VERSION" x86_64
             '
       - name: Upload Linux Qt GUI x86_64 Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-gui-x86_64
           path: LinuxCommandLibrary-*-linux-gui-x86_64.tar.gz
@@ -292,7 +292,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set execution flag for packager
         run: chmod +x scripts/package-linux-gui.sh
       - name: Install Qt 6 and CMake
@@ -304,7 +304,7 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           scripts/package-linux-gui.sh "$VERSION" aarch64
       - name: Upload Linux Qt GUI aarch64 Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-gui-aarch64
           path: LinuxCommandLibrary-*-linux-gui-aarch64.tar.gz
@@ -314,9 +314,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -382,7 +382,7 @@ jobs:
           test -f "${APPIMAGE_NAME}.zsync"
           ls -la LinuxCommandLibrary-*-linux.AppImage*
       - name: Upload AppImage Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: appimage-package
           path: |
@@ -395,9 +395,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Download Linux Tarball
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: linux-tar-package
       - name: Install Flatpak and Builder
@@ -421,7 +421,7 @@ jobs:
           flatpak-builder --repo=repo --force-clean build-dir io.github.simonschubert.LinuxCommandLibrary.yaml
           flatpak build-bundle repo ../LinuxCommandLibrary.flatpak io.github.simonschubert.LinuxCommandLibrary
       - name: Upload Flatpak Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: flatpak-package
           path: LinuxCommandLibrary.flatpak
@@ -431,11 +431,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Setup JDK
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -488,82 +488,82 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Download APK Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: signed-apk
 
       - name: Download CLI Linux x64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: cli-linux-x64
 
       - name: Download CLI Linux arm64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: cli-linux-arm64
 
       - name: Download CLI macOS x64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: cli-macos-x64
 
       - name: Download CLI macOS arm64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: cli-macos-arm64
 
       - name: Download CLI Windows x64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: cli-windows-x64
 
       - name: Download DMG Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: dmg-package
 
       - name: Download MSI Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: msi-package
 
       - name: Download DEB Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: deb-package
 
       - name: Download RPM Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: rpm-package
 
       - name: Download AppImage Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: appimage-package
 
       - name: Download Linux Tarball Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: linux-tar-package
 
       - name: Download Linux Qt GUI x86_64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: linux-gui-x86_64
 
       - name: Download Linux Qt GUI aarch64 Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: linux-gui-aarch64
 
       - name: Download Flatpak Artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: flatpak-package
 
@@ -616,7 +616,7 @@ jobs:
           test -f "LinuxCommandLibrary-${VERSION}-linux-gui-aarch64.tar.gz"
 
       - name: Create Github Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: Release ${{ github.ref_name }}
           body_path: changelog.txt
