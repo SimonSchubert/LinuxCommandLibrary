@@ -25,7 +25,7 @@ jobs:
       - uses: android-actions/setup-android@v4
         with:
           packages: platform-tools
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: gradle/actions/setup-gradle@v6
       # leftover lint errors (not auto-fixable) must not skip screenshot updates
       - run: ./gradlew :composeApp:lintFix :android:lintFix
         continue-on-error: true
