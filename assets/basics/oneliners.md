@@ -152,6 +152,7 @@
 
 ## Pipe output to clipboard
 ```command | [xclip](/man/xclip) -sel clip```
+```command | [wl-copy](/man/wl-copy)```
 
 ## Run command in background
 ```command &```
