@@ -121,6 +121,8 @@ You can redirect standard input, output and error by adding these sequences afte
 | | `[cowsay](/man/cowsay) < example.txt`                                                                          |
 | **2>** | send error messages to file (overwriting). (This means that errors can be directed separately from normal output.) |
 | | `[rm](/man/rm) -vf folder1 file1 > out.txt 2> err.txt` |
+| **2>&1** | redirect standard error (stderr) to standard output (stdout) so both can be piped to another command |
+| | `do_something 2>&1 \| [tee](/man/tee) output.log` |
 
 ## Special characters in commands
 Shell special characters are interpreted by the shell as soon as it is given the command. For example, if you type ls *.bak, the shell translates *.bak to the list of all files in the current folder whose names end in .bak. The ls command never sees the asterisk. So if you want to search for files which actually have an asterisk in their names, you have to escape the asterisk to stop the shell from interpreting it.
