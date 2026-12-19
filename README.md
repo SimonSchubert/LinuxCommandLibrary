@@ -39,6 +39,15 @@ CLI:
 yay -S lcl-bin
 ```
 
+### StarDict dictionary
+
+Download [linux-command-library-stardict.zip](https://github.com/SimonSchubert/LinuxCommandLibrary/releases/latest/download/linux-command-library-stardict.zip) and extract the `.ifo`, `.idx` and `.dict` files together into one folder.
+
+- **KOReader** — Place the folder under `data/dict/` in your KOReader data directory and restart KOReader.
+- **GoldenDict-ng** — Add the folder under **Edit → Dictionaries → Sources → Files**, then rescan the dictionaries.
+
+Look up a command such as `ls` or `grep` to check the installation.
+
 ### Android screenshots
 
 <p>
