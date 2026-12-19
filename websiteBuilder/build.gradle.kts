@@ -6,6 +6,7 @@ group = "com.linuxcommandlibrary"
 version = "1.0"
 
 dependencies {
+    testImplementation(kotlin("test"))
     implementation(project(":common"))
     implementation(libs.kotlinx.html.jvm)
     implementation(libs.json)
@@ -37,4 +38,11 @@ tasks.register<JavaExec>("runWebsiteBuilder") {
             ?.filter { it.isNotEmpty() }
             ?: emptyList()
     args(commands)
+}
+
+tasks.register<JavaExec>("runStarDictBuilder") {
+    classpath = sourceSets["main"].runtimeClasspath
+    mainClass.set("com.linuxcommandlibrary.desktop.StarDictBuilderKt")
+    workingDir = rootProject.projectDir
+    args(layout.buildDirectory.dir("stardict").get().asFile.absolutePath)
 }

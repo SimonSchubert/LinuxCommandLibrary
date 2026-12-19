@@ -75,6 +75,16 @@ class MarkdownBuilder {
         stream.appendLine("```")
         stream.appendLine()
 
+        stream.appendLine("### StarDict dictionary")
+        stream.appendLine()
+        stream.appendLine("Download [linux-command-library-stardict.zip](https://github.com/SimonSchubert/LinuxCommandLibrary/releases/latest/download/linux-command-library-stardict.zip) and extract the `.ifo`, `.idx` and `.dict` files together into one folder.")
+        stream.appendLine()
+        stream.appendLine("- **KOReader** — Place the folder under `data/dict/` in your KOReader data directory and restart KOReader.")
+        stream.appendLine("- **GoldenDict-ng** — Add the folder under **Edit → Dictionaries → Sources → Files**, then rescan the dictionaries.")
+        stream.appendLine()
+        stream.appendLine("Look up a command such as `ls` or `grep` to check the installation.")
+        stream.appendLine()
+
         listOf(
             Triple("Android", listOf("screen-android-1.png", "screen-android-2.png"), 200),
             Triple("iOS", listOf("screen-ios-1.png", "screen-ios-2.png"), 200),

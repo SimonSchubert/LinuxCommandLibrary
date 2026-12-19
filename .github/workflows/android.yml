@@ -59,6 +59,14 @@ jobs:
           java-version: "21"
       - name: Set execution flag for gradlew
         run: chmod +x gradlew
+      - name: Build StarDict dictionary
+        run: ./gradlew :websiteBuilder:test :websiteBuilder:runStarDictBuilder --stacktrace
+      - name: Upload StarDict Artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: stardict
+          path: websiteBuilder/build/stardict/linux-command-library-stardict.zip
+          if-no-files-found: error
       - name: Build Linux CLI binaries
         run: ./gradlew :cli:linkReleaseExecutableLinuxX64 :cli:linkReleaseExecutableLinuxArm64 --stacktrace
       - name: Package Linux x64 CLI
@@ -497,6 +505,11 @@ jobs:
         with:
           name: signed-apk
 
+      - name: Download StarDict Artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: stardict
+
       - name: Download CLI Linux x64 Artifact
         uses: actions/download-artifact@v8
         with:
@@ -622,3 +635,4 @@ jobs:
           body_path: changelog.txt
           files: |
             LinuxCommandLibrary-*
+            linux-command-library-stardict.zip
