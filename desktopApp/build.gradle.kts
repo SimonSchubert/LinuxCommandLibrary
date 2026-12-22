@@ -64,6 +64,9 @@ compose.desktop {
             configurationFiles.from(project.file("desktop-rules.pro"))
             obfuscate.set(false)
             optimize.set(true)
+            // Ship one jar: jpackage's Linux launcher segfaults once the classpath outgrows
+            // an 8 KB pipe (JDK-8380085, not backported to JDK 21).
+            joinOutputJars.set(true)
         }
 
         nativeDistributions {
