@@ -35,8 +35,8 @@ modules:
 
     sources:
       - type: file
-        url: https://github.com/SimonSchubert/LinuxCommandLibrary/releases/download/v4.9.2/LinuxCommandLibrary-4.9.2-linux-x86_64.tar.gz
-        sha256: c9fb6b2668e04f980a7f1bbf23893558f2159725de6b60682cda07077b912a4b
+        url: https://github.com/SimonSchubert/LinuxCommandLibrary/releases/download/v4.9.3/LinuxCommandLibrary-4.9.3-linux-x86_64.tar.gz
+        sha256: f2cdd58683feba37935c3b71a91a50d42d6b890a5da91ca7e83616c16afbc22a
         dest-filename: LinuxCommandLibrary-linux-x86_64.tar.gz
         x-checker-data:
           type: json
