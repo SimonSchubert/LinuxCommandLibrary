@@ -97,4 +97,4 @@ Requires libvirt daemon. Root for system VMs. XML syntax complex.
 
 # SEE ALSO
 
-[virt-manager](/man/virt-manager)(1), [qemu](/man/qemu)(1), [kvm](/man/kvm)(1)
+[virt-manager](/man/virt-manager)(1), [qemu](/man/qemu)(1), [kvm](/man/kvm)(1), [virt-admin](/man/virt-admin)(1)

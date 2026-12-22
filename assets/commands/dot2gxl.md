@@ -85,7 +85,7 @@ Conversion runs in only one direction even when several files have mixed suffixe
 
 # SEE ALSO
 
-[gv2gxl](/man/gv2gxl)(1), [gxl2gv](/man/gxl2gv)(1), [dot](/man/dot)(1), [graphml2gv](/man/graphml2gv)(1)
+[gv2gxl](/man/gv2gxl)(1), [gxl2gv](/man/gxl2gv)(1), [dot](/man/dot)(1), [graphml2gv](/man/graphml2gv)(1), [gxl2dot](/man/gxl2dot)(1)
 
 # RESOURCES
 

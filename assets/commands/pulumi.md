@@ -107,4 +107,4 @@ Requires Pulumi account or self-hosted backend. State management important. Prov
 
 # SEE ALSO
 
-[terraform](/man/terraform)(1), [aws](/man/aws)(1), [kubectl](/man/kubectl)(1), [cdktf](/man/cdktf)(1)
+[terraform](/man/terraform)(1), [aws](/man/aws)(1), [kubectl](/man/kubectl)(1), [cdktf](/man/cdktf)(1), [pulumi-convert](/man/pulumi-convert)(1), [pulumi-package](/man/pulumi-package)(1), [pulumi-logs](/man/pulumi-logs)(1)

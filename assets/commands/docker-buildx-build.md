@@ -159,7 +159,7 @@ Docker's image builder dates to the **2013** Docker release. **BuildKit** landed
 
 # SEE ALSO
 
-[docker-build](/man/docker-build)(1), [docker-buildx-create](/man/docker-buildx-create)(1), [docker-buildx-ls](/man/docker-buildx-ls)(1), [docker-buildx-inspect](/man/docker-buildx-inspect)(1), [docker](/man/docker)(1)
+[docker-build](/man/docker-build)(1), [docker-buildx-create](/man/docker-buildx-create)(1), [docker-buildx-ls](/man/docker-buildx-ls)(1), [docker-buildx-inspect](/man/docker-buildx-inspect)(1), [docker](/man/docker)(1), [docker-buildx-bake](/man/docker-buildx-bake)(1), [docker-buildx-history](/man/docker-buildx-history)(1), [docker-buildx-imagetools](/man/docker-buildx-imagetools)(1)
 
 # RESOURCES
 

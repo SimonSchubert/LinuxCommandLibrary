@@ -101,4 +101,4 @@ Development began in **1993** by Bob Amstadt and Eric Youngdale, making Wine one
 
 # SEE ALSO
 
-[winetricks](/man/winetricks)(1), [winecfg](/man/winecfg)(1)
+[winetricks](/man/winetricks)(1), [winecfg](/man/winecfg)(1), [wine64](/man/wine64)(1)

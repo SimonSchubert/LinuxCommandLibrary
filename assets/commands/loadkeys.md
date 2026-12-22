@@ -96,4 +96,4 @@ Only affects Linux virtual consoles, not X11 or Wayland. Changes apply to all vi
 
 # SEE ALSO
 
-[dumpkeys](/man/dumpkeys)(1), [showkey](/man/showkey)(1), [setxkbmap](/man/setxkbmap)(1), [localectl](/man/localectl)(1)
+[dumpkeys](/man/dumpkeys)(1), [showkey](/man/showkey)(1), [setxkbmap](/man/setxkbmap)(1), [localectl](/man/localectl)(1), [kbd_mode](/man/kbd_mode)(1), [kbdinfo](/man/kbdinfo)(1)

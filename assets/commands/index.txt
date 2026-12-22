@@ -289,28 +289,40 @@ apptainer.md
 apropos.md
 apsw.md
 apt-add-repository.md
+apt-autoclean.md
 apt-autoremove.md
 apt-cache.md
 apt-cdrom.md
+apt-changelog.md
 apt-clean.md
 apt-clone.md
 apt-config.md
+apt-depends.md
+apt-download.md
 apt-extracttemplates.md
 apt-file.md
 apt-ftparchive.md
+apt-full-upgrade.md
 apt-get.md
 apt-install.md
 apt-key.md
 apt-list.md
 apt-mark.md
 apt-moo.md
+apt-policy.md
 apt-purge.md
 apt-reinstall.md
 apt-remove.md
+apt-search.md
 apt-secure.md
 apt-show.md
+apt-showsrc.md
 apt-sortpkgs.md
+apt-source.md
 apt-update.md
+apt-upgrade.md
+apt-why-not.md
+apt-why.md
 apt.md
 aptd.md
 aptdcon.md
@@ -362,6 +374,7 @@ ark.md
 arkade.md
 arm-none-eabi-gdb.md
 arm2hpdl.md
+arma-3.md
 arp-scan.md
 arp.md
 arpaname.md
@@ -524,6 +537,7 @@ aws-cognito-identity.md
 aws-cognito-idp.md
 aws-configure.md
 aws-cur.md
+aws-dms.md
 aws-dynamodb.md
 aws-dynamodbstreams.md
 aws-ec2.md
@@ -706,6 +720,11 @@ bcachefs.md
 bcal.md
 bccmd.md
 bcd.md
+bcftools-index.md
+bcftools-norm.md
+bcftools-query.md
+bcftools-stats.md
+bcftools-view.md
 bcftools.md
 bchunk.md
 bcomps.md
@@ -792,6 +811,7 @@ blkpr.md
 blktrace.md
 blockdev.md
 blockout2.md
+blood.md
 bloodhound-python.md
 bloodhound.md
 bluebuild.md
@@ -1221,8 +1241,10 @@ chkfont.md
 chkit.md
 chkrootkit.md
 chmem.md
+chmig.md
 chmod.md
 chntpw.md
+chonk.md
 choom.md
 choose.md
 chown.md
@@ -1881,9 +1903,12 @@ docbook2html.md
 dockdiver.md
 docker-agent.md
 docker-build.md
+docker-buildx-bake.md
 docker-buildx-build.md
 docker-buildx-create.md
 docker-buildx-du.md
+docker-buildx-history.md
+docker-buildx-imagetools.md
 docker-buildx-inspect.md
 docker-buildx-ls.md
 docker-buildx-prune.md
@@ -2012,6 +2037,7 @@ dolt-version.md
 dolt.md
 domainname.md
 done.md
+dont-starve-together.md
 doom.md
 doomformer.md
 dopewars.md
@@ -2487,6 +2513,8 @@ flatpak-install.md
 flatpak-list.md
 flatpak-mask.md
 flatpak-override.md
+flatpak-permissions.md
+flatpak-pin.md
 flatpak-ps.md
 flatpak-remote-add.md
 flatpak-remote-delete.md
@@ -2494,6 +2522,7 @@ flatpak-remote-info.md
 flatpak-remote-ls.md
 flatpak-remote-modify.md
 flatpak-remotes.md
+flatpak-repair.md
 flatpak-run.md
 flatpak-search.md
 flatpak-uninstall.md
@@ -2660,6 +2689,7 @@ gamescope.md
 gammastep.md
 ganache-cli.md
 ganache.md
+garrys-mod.md
 gat.md
 gatsby.md
 gau.md
@@ -3110,6 +3140,8 @@ gksu.md
 gksudo.md
 glab-alias.md
 glab-auth.md
+glab-ci.md
+glab-config.md
 glab-issue.md
 glab-label.md
 glab-mr-create.md
@@ -3119,6 +3151,7 @@ glab-pipeline.md
 glab-release.md
 glab-repo.md
 glab-schedule.md
+glab-snippet.md
 glab-ssh-key.md
 glab-variable.md
 glab.md
@@ -3272,6 +3305,7 @@ gradle-test.md
 gradle-wrapper.md
 gradle.md
 graf.md
+grafana-cli-plugins.md
 grafana-cli.md
 grafana-server.md
 grafana.md
@@ -3412,6 +3446,7 @@ gvmap.md
 gvpack.md
 gvpr.md
 gxditview.md
+gxl2dot.md
 gxl2gv.md
 gyb.md
 gzexe.md
@@ -4162,6 +4197,7 @@ kanha.md
 kaniko.md
 kanwas.md
 kapp.md
+karbon.md
 karotte.md
 kaskade.md
 kassette.md
@@ -4170,6 +4206,8 @@ kat.md
 katana.md
 kate.md
 kb.md
+kbd_mode.md
+kbdinfo.md
 kbt.md
 kcadm.sh.md
 kcat.md
@@ -4234,6 +4272,7 @@ kiterunner-wordlist.md
 kiterunner.md
 kitex.md
 kith.md
+kitten-red-cli.md
 kitty.md
 kividb.md
 kiwi-ng.md
@@ -4282,6 +4321,7 @@ kpackagetool5.md
 kpackagetool6.md
 kpartx.md
 kplay.md
+kpsewhich.md
 kr.md
 krdc.md
 krdpserver.md
@@ -4541,6 +4581,7 @@ llm-install.md
 llm-keys.md
 llm-logs.md
 llm-models.md
+llm-similar.md
 llm.md
 llmcat.md
 llmtee.md
@@ -4598,6 +4639,7 @@ logss.md
 logstash.md
 logwatch.md
 lolcat.md
+lone.md
 longbridge.md
 look.md
 lookandfeeltool.md
@@ -4705,15 +4747,20 @@ lxc-attach.md
 lxc-checkconfig.md
 lxc-console.md
 lxc-create.md
+lxc-delete.md
 lxc-destroy.md
+lxc-exec.md
 lxc-info.md
+lxc-init.md
 lxc-ls.md
 lxc-network.md
 lxc-profile.md
 lxc-start.md
 lxc-stop.md
 lxc-top.md
+lxc-version.md
 lxc.md
+lxd.md
 lxi.md
 lxterminal.md
 ly.md
@@ -4955,6 +5002,7 @@ mirrorselect.md
 misa.md
 mise.md
 mispipe.md
+mist.md
 mitmdump.md
 mitmproxy.md
 mitmweb.md
@@ -5452,6 +5500,7 @@ notox.md
 nova.md
 now.md
 nox.md
+noyce.md
 npc-forge.md
 nping.md
 npm-access.md
@@ -5745,6 +5794,7 @@ openshell-vm-init.md
 openshell.md
 openshot-render.md
 openshot.md
+openspans.md
 openssl-ca.md
 openssl-crl.md
 openssl-dgst.md
@@ -5841,6 +5891,7 @@ p11-kit.md
 p4.md
 p5.md
 p7zip.md
+pa.md
 pacaur.md
 paccache.md
 paccapability.md
@@ -6519,6 +6570,7 @@ podman-images.md
 podman-import.md
 podman-load.md
 podman-login.md
+podman-logs.md
 podman-machine.md
 podman-network.md
 podman-ps.md
@@ -6706,6 +6758,7 @@ preloop-runner.md
 preloop-server.md
 preloop.md
 prename.md
+presentations.md
 presenterm.md
 prettier.md
 pretty-bytes.md
@@ -6818,6 +6871,7 @@ pulumi-about.md
 pulumi-cancel.md
 pulumi-config.md
 pulumi-console.md
+pulumi-convert.md
 pulumi-destroy.md
 pulumi-down.md
 pulumi-env.md
@@ -6826,8 +6880,10 @@ pulumi-import.md
 pulumi-install.md
 pulumi-login.md
 pulumi-logout.md
+pulumi-logs.md
 pulumi-new.md
 pulumi-org.md
+pulumi-package.md
 pulumi-plugin.md
 pulumi-policy.md
 pulumi-preview.md
@@ -7689,6 +7745,7 @@ showmount.md
 shpool.md
 shred.md
 shuf.md
+shuffledns.md
 shutdown.md
 sic.md
 sicstus.md
@@ -8020,6 +8077,7 @@ sunicontopnm.md
 supabase.md
 supercollider.md
 superfile.md
+supergif.md
 superseedr.md
 supervisorctl.md
 supervisord.md
@@ -8160,6 +8218,7 @@ systemctl-unset-environment.md
 systemctl-whoami.md
 systemctl.md
 systemd-ac-power.md
+systemd-analyze-calendar.md
 systemd-analyze.md
 systemd-ask-password.md
 systemd-cat.md
@@ -8282,18 +8341,23 @@ terraform-apply.md
 terraform-console.md
 terraform-destroy.md
 terraform-fmt.md
+terraform-force-unlock.md
 terraform-get.md
 terraform-graph.md
 terraform-import.md
 terraform-init.md
 terraform-login.md
 terraform-logout.md
+terraform-metadata.md
+terraform-modules.md
 terraform-output.md
 terraform-plan.md
 terraform-providers.md
 terraform-query.md
 terraform-show.md
+terraform-state.md
 terraform-taint.md
+terraform-test.md
 terraform-tui.md
 terraform-untaint.md
 terraform-validate.md
@@ -8302,6 +8366,7 @@ terraform-workspace.md
 terraform.md
 terraformer.md
 terragrunt.md
+terramate.md
 terraria.md
 terrascan.md
 tesseract.md
@@ -8704,6 +8769,7 @@ unoconv.md
 unopkg.md
 unp.md
 unrar.md
+unreal-tournament.md
 unref.md
 unrtf.md
 unset.md
@@ -8922,7 +8988,9 @@ virsh-snapshot-dumpxml.md
 virsh-snapshot-list.md
 virsh-undefine.md
 virsh.md
+virt-admin.md
 virt-clone.md
+virt-convert.md
 virt-customize.md
 virt-install.md
 virt-manager.md
@@ -8946,6 +9014,7 @@ vitree.md
 viu.md
 vivaldi-stable.md
 vivaldi.md
+vizbin.md
 vkcheck.md
 vkcube.md
 vkcubepp.md
@@ -9000,6 +9069,7 @@ wacli-messages-context.md
 wacli-messages-list.md
 wacli-messages-search.md
 wacli-messages-show.md
+wacli-send.md
 wacli.md
 wafw00f.md
 waifu2x-ncnn-vulkan.md
@@ -9115,6 +9185,7 @@ wine-sc.md
 wine-start.md
 wine-uninstaller.md
 wine.md
+wine64.md
 wineboot.md
 winecfg.md
 winedbg.md
@@ -9252,6 +9323,7 @@ xgamma.md
 xgettext.md
 xh.md
 xhost.md
+xibe.md
 xidel.md
 ximtoppm.md
 xinit.md

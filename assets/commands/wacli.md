@@ -107,4 +107,4 @@ wacli was created by **Peter Steinberger** (steipete) and written in **Go**. The
 
 # SEE ALSO
 
-[neomutt](/man/neomutt)(1)
+[neomutt](/man/neomutt)(1), [wacli-send](/man/wacli-send)(1)

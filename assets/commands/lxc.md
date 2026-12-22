@@ -148,4 +148,4 @@ Requires LXD daemon running (lxd init to configure). Container names can be pref
 
 # SEE ALSO
 
-[lxc-attach](/man/lxc-attach)(1), [lxc-start](/man/lxc-start)(1), [docker](/man/docker)(1), [podman](/man/podman)(1)
+[lxc-attach](/man/lxc-attach)(1), [lxc-start](/man/lxc-start)(1), [docker](/man/docker)(1), [podman](/man/podman)(1), [lxd](/man/lxd)(1), [lxc-exec](/man/lxc-exec)(1), [lxc-init](/man/lxc-init)(1), [lxc-delete](/man/lxc-delete)(1)

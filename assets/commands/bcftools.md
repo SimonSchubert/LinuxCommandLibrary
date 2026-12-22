@@ -144,7 +144,7 @@ bcftools was developed as part of the **SAMtools** project, initially created by
 <!-- packages: 2026-07-22 -->
 # SEE ALSO
 
-[samtools](/man/samtools)(1), [tabix](/man/tabix)(1), [bgzip](/man/bgzip)(1), [vcftools](/man/vcftools)(1)
+[samtools](/man/samtools)(1), [tabix](/man/tabix)(1), [bgzip](/man/bgzip)(1), [vcftools](/man/vcftools)(1), [bcftools-view](/man/bcftools-view)(1), [bcftools-query](/man/bcftools-query)(1), [bcftools-norm](/man/bcftools-norm)(1), [bcftools-stats](/man/bcftools-stats)(1), [bcftools-index](/man/bcftools-index)(1)
 
 # RESOURCES
 

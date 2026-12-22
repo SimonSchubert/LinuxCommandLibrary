@@ -80,4 +80,4 @@ Requires good resolver list. High rates may trigger rate limiting. Resolver reli
 
 # SEE ALSO
 
-[dig](/man/dig)(1), [host](/man/host)(1), [subfinder](/man/subfinder)(1), [dnsx](/man/dnsx)(1)
+[dig](/man/dig)(1), [host](/man/host)(1), [subfinder](/man/subfinder)(1), [dnsx](/man/dnsx)(1), [shuffledns](/man/shuffledns)(1)
