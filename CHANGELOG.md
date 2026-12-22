@@ -1,3 +1,17 @@
+## v4.9.3 - 2026-12-23
+
+### Features
+- Added 200 new commands, including more apt, Flatpak, UFW, Terraform and bcftools subcommands, xorriso, lxd, tfenv and lua-language-server
+
+### Fixes
+- Fixed the Linux desktop app crashing on launch for some users
+- Fixed formatting on new command pages and the clock-rs config example
+
+### Improvements
+- Improved and expanded many existing command pages
+- Native Qt Linux app no longer needs libxcrypt-compat
+- Upgraded dependencies (Compose Multiplatform 1.13.0, Android Gradle Plugin 9.5.3)
+
 ## v4.9.2 - 2026-11-09
 
 ### Features

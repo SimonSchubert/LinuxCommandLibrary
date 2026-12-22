@@ -1,1 +1,1 @@
-9408 manual pages, 30 basic categories and a bunch of general terminal tips.
+9608 manual pages, 30 basic categories and a bunch of general terminal tips.

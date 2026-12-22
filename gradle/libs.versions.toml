@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
-appVersion = "4.9.2"
-androidVersionCode = "176"
+appVersion = "4.9.3"
+androidVersionCode = "177"
 android-compileSdk = "37"
 android-minSdk = "24"
 android-targetSdk = "37"

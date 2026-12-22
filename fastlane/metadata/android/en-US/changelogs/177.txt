@@ -1,0 +1,4 @@
+Added 200 new commands, including more apt, Flatpak, UFW, Terraform and bcftools subcommands, xorriso, lxd, tfenv and lua-language-server
+Fixed formatting on new command pages and the clock-rs config example
+Improved and expanded many existing command pages
+Upgraded dependencies
