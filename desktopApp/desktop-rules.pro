@@ -93,3 +93,8 @@
 # Harmless once version.set("7.5.0") is in place; kept as defence-in-depth.
 -dontwarn androidx.compose.material.**
 -keep class androidx.compose.material3.** { *; }
+
+# ProGuard's optimizer writes an invalid stack map for ListItemKt.InteractiveListItem, so the
+# app dies with a VerifyError when a clickable list item is shown (e.g. search results).
+# A plain -keep still lets method bodies be optimized; includecode leaves them untouched.
+-keep,includecode class androidx.compose.material3.ListItemKt { *; }
